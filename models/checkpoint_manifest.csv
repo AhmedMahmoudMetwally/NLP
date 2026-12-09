@@ -1,0 +1,4 @@
+model,checkpoint_filename,size_bytes,sha256,source
+Model 1,character_features.pt,4604461,bba2728bde51c4c797a5b3df621682319113c6f895ba79693d4845f87ccecf56,https://drive.google.com/drive/folders/1xdvkQJiGx3VymHEZug98h9KlBXw2iD_1
+Model 2,model.safetensors,651398148,Available in Google Drive; hash not included in this manifest.,https://drive.google.com/drive/folders/1HtnU8o_HCcw4RLhxzSorrUQPFHhOw4a0
+Model 3,model3_multitask_best.pt,651473230,Available in Google Drive; hash not included in this manifest.,https://drive.google.com/drive/folders/1SSBlUG5I84EW7lXSSCCkePHn7nMlIJYI

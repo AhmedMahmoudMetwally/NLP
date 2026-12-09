@@ -1,0 +1,4 @@
+run,normalization,character_features,dev_lid_macro_f1,dev_sentiment_macro_f1,test_lid_macro_f1,test_lid_accuracy,test_sentiment_macro_f1,test_sentiment_accuracy
+normalization_0_characters_0,False,False,1.0,0.9970311726867888,1.0,1.0,0.997237206381825,0.9972067039106145
+normalization_1_characters_0,True,False,1.0,1.0,1.0,1.0,1.0,1.0
+normalization_0_characters_1,False,True,0.28197705585933314,0.1612021857923497,0.2766215174540249,0.7092038396386222,0.17558299039780523,0.3575418994413408
